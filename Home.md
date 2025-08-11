@@ -8,3 +8,20 @@ La potenza di questa macchina, infatti, era tale da impedire a chiunque non cono
 
 DESCRIZIONE: <br />
 Per utilizzare il dispositivo (alimentato a batteria) bastava scrivere sulla tastiera il messaggio e, man mano che si pigiavano i tasti si accendevano su una <i>lampboard</i> le lettere corrispondenti.
+
+
+## 🧠 Wiki – Approfondimento completo
+
+### Cosa metterci:
+
+| Sezione Wiki | Contenuti suggeriti |
+|--------------|---------------------|
+| **Storia della macchina Enigma** | Contesto storico, foto, riferimenti |
+| **Funzionamento reale di Enigma** | Spiegazione rotori, plugboard, ecc. |
+| **Architettura del tuo emulatore** | Classi Java, diagrammi, flusso |
+| **Guida all’utilizzo** | Comandi, esempi pratici |
+| **Configurazioni avanzate** | Rotori custom, casi reali |
+| **Domande frequenti** | FAQ e risposte comuni |
+| **Credits & fonti** | Riferimenti storici o tecnici |
+
+---
